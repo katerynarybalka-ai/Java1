@@ -14,7 +14,7 @@ public class Main {
         double deliverySum = getDelivery(totalWeightForGoods);
         double discount = getDiscount(totalPriceForGoods, hasDiscount);
         double customsDuty = getCustomsDuty(totalPriceForGoods, hasDiscount);
-        double totalAmount = getTotalAmount(totalPriceForGoods, deliverySum, discount, customsDuty);
+        double totalAmount = getTotalAmount(totalPriceForGoods, discount, deliverySum, customsDuty);
 
 
         System.out.println("Total price for goods = " + totalPriceForGoods);
@@ -25,38 +25,37 @@ public class Main {
     }
 
     public static double getTotalPrice(int quantity, double pricePerUnit) {
-            return quantity * pricePerUnit;
-        }
+        return quantity * pricePerUnit;
+    }
 
     public static double getTotalWeight(double weightPerUnit, int quantity) {
-            return weightPerUnit * quantity;
-        }
+        return weightPerUnit * quantity;
+    }
 
-    public static double getDelivery(double totalWeightForGoods){
-        if(totalWeightForGoods <= 2) {
+    public static double getDelivery(double totalWeightForGoods) {
+        if (totalWeightForGoods <= 2) {
             return 5;
-                }
-            return 12;
         }
+        return 12;
+    }
 
     public static double getDiscount(double totalPriceForGoods, boolean hasDiscount) {
-        if(hasDiscount && totalPriceForGoods > 50) {
-            return totalPriceForGoods + 0.10;
-            }
-            return 0;
+        if (hasDiscount && totalPriceForGoods > 50) {
+            return totalPriceForGoods * 0.10;
         }
+        return 0;
+    }
 
     public static double getCustomsDuty(double totalPriceForGoods, boolean hasDiscount) {
         if (!hasDiscount && totalPriceForGoods > 100) {
-            return totalPriceForGoods + 0.10;
+            return totalPriceForGoods * 0.10;
         }
-            return 0;
+        return 0;
     }
 
-    public static double getTotalAmount(double totalPriceForGoods, double discount, double deliverySum, double customsDuty){
+    public static double getTotalAmount(double totalPriceForGoods, double discount, double deliverySum, double customsDuty) {
         return totalPriceForGoods - discount + deliverySum + customsDuty;
     }
-
 
 
 }
