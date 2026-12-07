@@ -1,10 +1,8 @@
 package org.example;
 
 import animals.Animal;
-import animals.Cat1;
-import animals.Cat2;
-import animals.Dog1;
-import animals.Dog2;
+import animals.Cat;
+import animals.Dog;
 
 public class Main2 {
 
@@ -15,23 +13,23 @@ public class Main2 {
         vterAnimal.makeSound();
 
 
-        Cat1 vterCat1 = new Cat1("Barsik", 8, true);
+        Cat vterCat1 = new Cat("Barsik", 8, true);
 
         vterCat1.printInfo();
         vterCat1.makeSound();
 
-        Cat2 vterCat2 = new Cat2("Melisa", 3, true);
+        Cat vterCat2 = new Cat("Melisa", 3, true);
 
         vterCat2.printInfo();
         vterCat2.makeSound();
 
 
-        Dog1 vterDog1 = new Dog1("Rex", 5, "Buldog");
+        Dog vterDog1 = new Dog("Rex", 5, "Buldog");
         vterDog1.printInfo();
         vterDog1.fetch();
         vterDog1.makeSound();
 
-        Dog2 vterDog2 = new Dog2("Reya", 6, "Akita");
+        Dog vterDog2 = new Dog("Reya", 6, "Akita");
         vterDog2.printInfo();
         vterDog2.fetch();
         vterDog2.makeSound();

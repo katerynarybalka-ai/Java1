@@ -1,8 +1,8 @@
 package animals;
 
-public class Cat1 extends Animal {
+public class Cat extends Animal {
 
-    public Cat1(String name, int age, boolean isInDoor) {
+    public Cat(String name, int age, boolean isInDoor) {
         super(name, age);
     }
 

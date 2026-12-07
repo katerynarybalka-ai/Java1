@@ -1,9 +1,8 @@
 package animals;
 
-public class Dog2 extends Animal {
-    public Dog2(String name, int age, String breed) {
-        this.name = name;
-        this.setAge(age);
+public class Dog extends Animal {
+    public Dog(String name, int age, String breed) {
+        super(name, age);
     }
 
     public void fetch() {
